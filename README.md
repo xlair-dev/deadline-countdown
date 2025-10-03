@@ -1,20 +1,14 @@
-# 📦 Python Simple Template
+# DDD (Deadline Driven Development, 締め切り駆動開発)
 
-This is a simple template for Python projects.
+残り 30 日なのでやべーとなって作った
 
-## ✨ Features
-
-- **Dependency Management:** Fast dependency installation and management with [uv](https://docs.astral.sh/uv/)
-- **Code Quality:** Code formatting and linting with [Ruff](https://docs.astral.sh/ruff/)
-- **Type Checking:** Static type error detection with [pyright](https://microsoft.github.io/pyright/)
-
-## 🚀 Usage
+## Usage
 
 ```sh
 uv sync
-uv run main.py
+DISCORD_WEBHOOK_URL=<your_webhook_url> uv run main.py
 ```
 
-## ⚙️ Dependencies
+## Dependencies
 
 - [uv](https://docs.astral.sh/uv/)
